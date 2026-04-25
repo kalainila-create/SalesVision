@@ -1,0 +1,8 @@
+OrderID,Date,Product,Category,Region,Sales
+1,2024-01-10,Chair,Furniture,South,5000
+2,2024-01-15,Table,Furniture,West,7000
+3,2024-02-05,Phone,Electronics,East,15000
+4,2024-02-20,Laptop,Electronics,North,30000
+5,2024-03-12,Pen,Stationery,South,2000
+6,2024-03-18,Notebook,Stationery,West,3000
+7,2024-04-05,Headphones,Electronics,East,8000
